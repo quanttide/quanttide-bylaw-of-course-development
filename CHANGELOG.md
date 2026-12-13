@@ -13,3 +13,4 @@
 ### 新增
 
 - 仓库初始化：README、index、myst 配置与许可
+- 课时评价标准章程：新增 `lessons/criteria.md`，收实践课评价对象、过程完备性四维度判定、判据规则与验证三步程序；index 增加入口，myst 目录挂载
