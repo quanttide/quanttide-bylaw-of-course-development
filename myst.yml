@@ -1,0 +1,14 @@
+version: 1
+project:
+  title: 量潮课程开发章程
+  description: 量潮课程开发章程 - 课程领域的根本规则与治理约定
+  keywords: [量潮, 课程开发, 章程]
+  authors:
+    - name: 量潮科技
+  license: CC-BY-4.0
+  toc:
+    - file: index.md
+site:
+  template: book-theme
+  options:
+    folders: true
