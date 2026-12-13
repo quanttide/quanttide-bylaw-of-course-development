@@ -1,10 +1,13 @@
-# quanttide-bylaw-of-course-development
+# 量潮课程研发章程
 
-量潮课程开发章程 — 课程领域的根本规则与治理约定。
+## 项目结构
 
-## 概述
-
-本仓库收录量潮课程开发章程。
+- `lessons/criteria.md` — 课时评价标准章程
+- `courses/criteria.md` — 课程评价标准章程
+- `index.md` — 章程总目录
+- `myst.yml` — MyST 出版配置
+- `CONTRIBUTING.md` — 章程贡献指南
+- `AGENTS.md` — Agent 工作指南
 
 ## 许可
 

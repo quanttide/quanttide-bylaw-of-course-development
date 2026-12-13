@@ -9,6 +9,7 @@ project:
   toc:
     - file: index.md
     - file: lessons/criteria.md
+    - file: courses/criteria.md
 site:
   template: book-theme
   options:
